@@ -1,0 +1,577 @@
+/* 
+.navbar {
+  min-height: 75px;
+  padding: 15px 7%;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 10px #00000008;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 800;
+  color: #6655dc;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.nav-links a {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.nav-links a:hover {
+  color: #6655dc;
+}
+
+.register-btn, .nav-btn {
+  background: #6655dc;
+  color: white !important;
+  padding: 11px 18px;
+  border-radius: 7px;
+  border: none;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .nav-links {
+    gap: 13px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+} */
+
+
+
+
+/* =====================================
+   CAREERCONNECT PREMIUM NAVBAR
+===================================== */
+
+.cc-navbar {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  min-height: 82px;
+  z-index: 1000;
+
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(20px);
+
+  border-bottom: 1px solid #eae6ff;
+  box-shadow: 0 5px 25px rgba(102, 85, 238, 0.09);
+}
+
+/* MAIN CONTAINER */
+
+.cc-nav-inner {
+  max-width: 1400px;
+  min-height: 82px;
+  margin: auto;
+  padding: 12px 5%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+/* =====================================
+   LOGO
+===================================== */
+
+.cc-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+
+  font-size: 23px;
+  font-weight: 900;
+
+  color: #25213f;
+  text-decoration: none !important;
+  white-space: nowrap;
+}
+
+.cc-brand-icon {
+  width: 45px;
+  height: 45px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 13px;
+
+  background: linear-gradient(
+    135deg,
+    #6655ee,
+    #bd50df
+  );
+
+  color: white;
+  font-size: 20px;
+
+  box-shadow: 0 6px 17px #8055e944;
+
+  transition: 0.3s ease;
+}
+
+.cc-brand:hover .cc-brand-icon {
+  transform: rotate(-10deg) scale(1.08);
+}
+
+.brand-highlight {
+  background: linear-gradient(
+    120deg,
+    #6655ee,
+    #eb5ba9
+  );
+
+  color: transparent;
+
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+
+/* =====================================
+   NAVIGATION LINKS
+===================================== */
+
+.cc-nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.cc-nav-link {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  padding: 13px 15px;
+
+  color: #68657e;
+  background: transparent;
+
+  border-radius: 10px;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  text-decoration: none !important;
+
+  transition: all 0.3s ease;
+}
+
+.cc-nav-link svg {
+  font-size: 15px;
+  flex-shrink: 0;
+}
+
+.cc-nav-link:hover {
+  color: #7052e8;
+  background: #f3efff;
+}
+
+.cc-nav-link.active {
+  color: #7052e8;
+  background: #f0ebff;
+}
+
+/* ACTIVE UNDERLINE */
+
+.cc-nav-link.active::after {
+  content: "";
+
+  position: absolute;
+
+  bottom: -5px;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  width: 25px;
+  height: 3px;
+
+  border-radius: 10px;
+
+  background: linear-gradient(
+    90deg,
+    #6655ee,
+    #ed5ba9
+  );
+}
+
+/* =====================================
+   LOGOUT BUTTON
+===================================== */
+
+.cc-nav-logout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  padding: 13px 19px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: linear-gradient(
+    120deg,
+    #6655ee,
+    #d951b1
+  );
+
+  color: white;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  white-space: nowrap;
+
+  box-shadow: 0 5px 15px #8055e944;
+
+  transition: all 0.3s ease;
+}
+
+.cc-nav-logout svg {
+  font-size: 14px;
+}
+
+.cc-nav-logout:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 9px 22px #8055e966;
+}
+
+/* =====================================
+   USER PROFILE
+===================================== */
+
+.cc-nav-right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 13px;
+}
+
+.cc-user-chip {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 6px 14px 6px 7px;
+
+  border: 1px solid #ebe5ff;
+  border-radius: 30px;
+
+  background: #faf8ff;
+
+  color: #514b73;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  white-space: nowrap;
+
+  box-shadow: 0 3px 12px #6655ee08;
+
+  transition: 0.3s;
+}
+
+.cc-user-chip:hover {
+  background: #f2edff;
+  border-color: #c9baff;
+}
+
+.cc-user-avatar {
+  width: 35px;
+  height: 35px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 50%;
+
+  background: linear-gradient(
+    135deg,
+    #6655ee,
+    #e65eae
+  );
+
+  color: white;
+
+  font-size: 15px;
+  font-weight: 800;
+}
+
+/* =====================================
+   REGISTER BUTTON
+===================================== */
+
+.cc-register-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  padding: 14px 21px;
+
+  border-radius: 10px;
+
+  background: linear-gradient(
+    120deg,
+    #6655ee,
+    #9f55df,
+    #e65eae
+  );
+
+  color: white !important;
+
+  text-decoration: none !important;
+
+  font-size: 13px;
+  font-weight: 800;
+
+  box-shadow: 0 6px 18px #8055e944;
+
+  transition: 0.3s;
+}
+
+.cc-register-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 9px 25px #8055e966;
+}
+
+/* =====================================
+   MOBILE MENU BUTTON
+===================================== */
+
+.cc-menu-toggle {
+  display: none;
+
+  width: 42px;
+  height: 42px;
+
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 10px;
+
+  background: #f0ebff;
+  color: #7052e8;
+
+  font-size: 19px;
+
+  transition: 0.3s;
+}
+
+.cc-menu-toggle:hover {
+  background: #e5dcff;
+  transform: scale(1.05);
+}
+
+/* MOBILE REGISTER */
+
+.cc-mobile-register {
+  display: none;
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 1050px) {
+
+  .cc-nav-inner {
+    padding: 12px 3%;
+    gap: 12px;
+  }
+
+  .cc-brand {
+    font-size: 19px;
+  }
+
+  .cc-nav-links {
+    gap: 3px;
+  }
+
+  .cc-nav-link {
+    padding: 12px 9px;
+    font-size: 12px;
+  }
+
+  .cc-user-chip {
+    font-size: 11px;
+  }
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 760px) {
+
+  .cc-nav-inner {
+    min-height: 73px;
+    padding: 10px 5%;
+  }
+
+  .cc-brand {
+    font-size: 20px;
+  }
+
+  .cc-brand-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .cc-menu-toggle {
+    display: flex;
+    flex-shrink: 0;
+  }
+
+  .cc-nav-right {
+    display: none;
+  }
+
+  /* DROPDOWN MENU */
+
+  .cc-nav-links {
+    position: absolute;
+
+    top: 73px;
+    left: 4%;
+    right: 4%;
+
+    display: none;
+
+    flex-direction: column;
+    align-items: stretch;
+
+    gap: 7px;
+
+    padding: 18px;
+
+    background: white;
+
+    border: 1px solid #ebe5ff;
+    border-radius: 15px;
+
+    box-shadow: 0 15px 35px #6655ee22;
+  }
+
+  .cc-nav-links.cc-open {
+    display: flex;
+    animation: ccMenuAnimation 0.25s ease;
+  }
+
+  .cc-nav-link {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    padding: 14px;
+
+    font-size: 14px;
+  }
+
+  .cc-nav-link.active::after {
+    display: none;
+  }
+
+  /* MOBILE LOGOUT */
+
+  .cc-nav-logout {
+    width: 100%;
+    justify-content: center;
+    margin-top: 7px;
+    padding: 14px;
+  }
+
+  /* MOBILE REGISTER */
+
+  .cc-mobile-register {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    padding: 14px;
+
+    margin-top: 7px;
+
+    border-radius: 9px;
+
+    background: linear-gradient(
+      120deg,
+      #6655ee,
+      #e65eae
+    );
+
+    color: white;
+
+    font-size: 13px;
+    font-weight: 800;
+  }
+
+  .cc-mobile-register:hover {
+    color: white;
+  }
+}
+
+/* =====================================
+   MENU ANIMATION
+===================================== */
+
+@keyframes ccMenuAnimation {
+
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+/* =====================================
+   ACCESSIBILITY
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .cc-navbar *,
+  .cc-navbar *::before,
+  .cc-navbar *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+}

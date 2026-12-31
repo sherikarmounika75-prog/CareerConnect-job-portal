@@ -1,0 +1,544 @@
+/* 
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+  --primary: #6655ee;
+  --secondary: #9b5de5;
+  --pink: #f15bb5;
+  --blue: #00bbf9;
+  --dark: #191a35;
+  --text: #686981;
+  --white: #ffffff;
+  --light: #f6f5ff;
+  --border: #e9e7f5;
+  --gradient: linear-gradient(120deg, #6655ee, #9b5de5, #f15bb5);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f8f7ff;
+  color: var(--dark);
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+  font-size: 14px;
+}
+
+button {
+  cursor: pointer;
+} */
+
+/* Navbar */
+
+/* /* .cc-nav-logout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 17px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(120deg, #6655ee, #e65eae);
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.cc-nav-logout:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 18px #8055e944;
+}
+
+@media (max-width: 760px) {
+  .cc-nav-right {
+    display: none;
+  }
+
+  .cc-nav-links .cc-nav-logout {
+    width: 100%;
+    margin-top: 8px;
+  }
+
+  .cc-nav-links.cc-open {
+    display: flex;
+  }
+
+  .cc-nav-links {
+    display: none;
+  }
+} */
+
+
+
+
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* =================================
+   1. GLOBAL VARIABLES
+================================= */
+
+:root {
+  --primary: #6554d9;
+  --primary-dark: #4935b5;
+  --secondary: #8b5cf6;
+  --blue: #3985ed;
+
+  --dark: #252044;
+  --text: #514d68;
+  --muted: #89859e;
+
+  --background: #f7f8ff;
+  --white: #ffffff;
+  --border: #eae7f5;
+
+  --success: #159957;
+  --danger: #e34b65;
+  --warning: #e99a35;
+
+  --radius: 16px;
+  --shadow: 0 10px 35px rgba(48, 37, 115, 0.08);
+}
+
+/* =================================
+   2. RESET
+================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', 'Poppins', sans-serif;
+  background: var(--background);
+  color: var(--dark);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* =================================
+   3. COMMON TYPOGRAPHY
+================================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--dark);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+p {
+  color: var(--text);
+}
+
+::selection {
+  background: #dcd5ff;
+  color: #30206e;
+}
+
+/* =================================
+   4. COMMON BUTTONS
+================================= */
+
+button,
+.primary-btn,
+.secondary-btn {
+  transition: all 0.3s ease;
+}
+
+.primary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 24px;
+  border-radius: 11px;
+  background: linear-gradient(135deg, #6554d9, #8b5cf6);
+  color: white;
+  font-weight: 700;
+  box-shadow: 0 6px 17px rgba(101, 84, 217, 0.20);
+}
+
+.primary-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(101, 84, 217, 0.28);
+}
+
+.secondary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 22px;
+  border: 1px solid #ded8fa;
+  border-radius: 11px;
+  background: white;
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.secondary-btn:hover {
+  background: #f0edff;
+  transform: translateY(-3px);
+}
+
+/* =================================
+   5. COMMON INPUTS
+================================= */
+
+input,
+textarea,
+select {
+  outline: none;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--primary) !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #aaa6ba;
+}
+
+input:disabled,
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* =================================
+   6. COMMON CARDS
+================================= */
+
+.common-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px;
+  box-shadow: var(--shadow);
+  transition: 0.3s ease;
+}
+
+.common-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 35px rgba(48, 37, 115, 0.12);
+}
+
+/* =================================
+   7. JOB CARD COMMON DESIGN
+================================= */
+
+.job-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 23px;
+  box-shadow: 0 7px 25px rgba(48, 37, 115, 0.06);
+  transition: 0.35s ease;
+}
+
+.job-card:hover {
+  transform: translateY(-7px);
+  border-color: #c9baff;
+  box-shadow: 0 16px 35px rgba(85, 65, 170, 0.13);
+}
+
+.company-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eeeaff;
+  color: var(--primary);
+  border-radius: 13px;
+  font-weight: 800;
+}
+
+.company-name {
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* =================================
+   8. COMMON SKILLS
+================================= */
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skills span {
+  padding: 6px 11px;
+  background: #f1eeff;
+  color: #6554c8;
+  border: 1px solid #e7e1ff;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* =================================
+   9. STATUS BADGES
+================================= */
+
+.status {
+  display: inline-block;
+  padding: 6px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.status.applied {
+  background: #eaf2ff;
+  color: #3676d7;
+}
+
+.status.selected {
+  background: #e7fff1;
+  color: #159957;
+}
+
+.status.rejected {
+  background: #fff0f0;
+  color: #d94d5d;
+}
+
+.status.pending {
+  background: #fff6e7;
+  color: #c98520;
+}
+
+/* =================================
+   10. EMPTY STATE
+================================= */
+
+.empty-state {
+  padding: 55px 20px;
+  text-align: center;
+  background: white;
+  border: 1px dashed #d8d2f0;
+  border-radius: 18px;
+}
+
+.empty-state h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.empty-state p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* =================================
+   11. PAGE ANIMATIONS
+================================= */
+
+.page-animation {
+  animation: pageEnter 0.5s ease both;
+}
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatAnimation {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* =================================
+   12. FORM COMMON DESIGN
+================================= */
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  color: var(--dark);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 13px 15px;
+  background: #fafaff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--dark);
+  transition: 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  background: white;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(101, 84, 217, 0.09);
+}
+
+/* =================================
+   13. ERROR AND SUCCESS MESSAGES
+================================= */
+
+.error-message {
+  color: var(--danger);
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.success-message {
+  color: var(--success);
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+/* =================================
+   14. SCROLLBAR
+================================= */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1effa;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b7a9ed;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8068dc;
+}
+
+/* =================================
+   15. RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+  }
+
+  .common-card {
+    padding: 18px;
+  }
+
+  .primary-btn,
+  .secondary-btn {
+    padding: 11px 17px;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 27px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  .common-card {
+    padding: 15px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
